@@ -1,0 +1,8 @@
+{
+  "name": "which-dog-today",
+  "version": "1.0.0",
+  "description": "Mini service: Which dog are you today?",
+  "scripts": {
+    "dev": "npx serve -p 3000 ."
+  }
+}

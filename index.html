@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Inner Dog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="app-container" id="app">
+        
+        <div class="intro-screen active" id="introCard">
+            <!-- Center Hero -->
+            <div class="hero-center">
+                <div class="hero-circle">
+                    <!-- Dog portrait -->
+                    <img src="assets/dog_joy.png" alt="" class="main-portrait">
+                    
+                    <!-- 3D floatings -->
+                    <img src="assets/paw_transparent.png" class="floating-item item-paw" alt="">
+                    <img src="assets/bone_transparent.png" class="floating-item item-bone" alt="">
+
+                    <!-- Stickers -->
+
+                    <div class="sticker sticker-fire">
+                        <span class="emoji">🔥</span>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+
+            <!-- Bottom Actions -->
+            <div class="bottom-action">
+                <h2 class="bottom-title" id="bottomTitle">Открой своё истинное собачье состояние</h2>
+                <div class="input-wrapper" id="inputWrapper">
+                    <input type="text" id="moodInput" placeholder="Напиши свою эмоцию или состояние">
+                    <button id="analyzeBtn" class="boost-btn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="19" x2="12" y2="5"></line>
+                            <polyline points="5 12 12 5 19 12"></polyline>
+                        </svg>
+                    </button>
+                    <div id="autocompleteList" class="autocomplete-items"></div>
+                </div>
+                <button class="ghost-btn dark" id="restartBtn" style="display: none; margin: 0 auto;">Я другая собака</button>
+                <p class="error-msg" id="errorMsg">Пожалуйста, напиши хоть что-нибудь!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
